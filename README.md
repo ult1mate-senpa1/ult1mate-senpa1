@@ -3,7 +3,7 @@
 ## Hi! welcome to my GitHub!!: 
 I'm Amie/Marmalade, I previously went by names such as Adeline, LicoriceCake, and Harvey!
 ## Who am I?:
-I'm a British non-binary pansexual aroace, who enjoys drawing, listening to music, and playing on older consoles like the Wii and PS3! (18+ Strangers DNI!!) My names originate from Pokémon Amie and Mizuki Akiyama's online name, Amia! I plan on going into coding and graphic design in the future!
+I'm a British non-binary pansexual aroace, who enjoys drawing, listening to music, and playing on older consoles like the Wii and PS3! (18+ Strangers DNI!!) I plan on going into coding and graphic design in the future!
 ## Fandoms!:
 I'm currently in fandoms such as Vocaloid, OSC, Jack Stauber, Animal Crossing! Previous fandoms include Pokémon (my interest comes back every couple years), Edmundverse, and Regretevator.
 ## Songs I like?:
