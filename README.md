@@ -7,7 +7,7 @@ I'm a British non-binary pansexual aroace, who enjoys drawing, listening to musi
 ## Fandoms!:
 I'm currently in fandoms such as Vocaloid, OSC, Jack Stauber, Animal Crossing! Previous fandoms include Pokémon (my interest comes back every couple years), Edmundverse, and Regretevator.
 ## Songs I like?:
-At the moment, I really like Ultimate Senpai by PinocchioP, Cheeseburger Family and Dinner Is Not Over by Jack Stauber, and When Spring Comes - Roundtable Reprise and Queen of Venus by Flavor Foley!
+At the moment, I really like Ultimate Senpai by PinocchioP, Cheeseburger Family and Dinner Is Not Over by Jack Stauber, and Cabinet Man by Lemon Demon!
 ## Favourite Characters?:
 Some of my favourite characters at this point in time are Remote (BFDI), Pencil (BFDI), Gumi (Vocaloid/SynthV), Kevin (SynthV), Pecan (Animal Crossing), and Adachi Rei (UTAU/Vocaloid)
 ## What platforms am I on?:
