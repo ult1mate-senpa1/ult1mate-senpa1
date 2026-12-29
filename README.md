@@ -3,15 +3,15 @@
 ## Hi! welcome to my GitHub!!: 
 I'm Amie/Marmalade, I previously went by names such as Adeline, LicoriceCake, and Harvey!
 ## Who am I?:
-I'm a British non-binary pansexual aroace, who enjoys drawing, listening to music, and playing on older consoles like the Wii and PS3! (18+ Strangers DNI!!) I plan on going into coding and graphic design in the future!
+I'm a British non-binary pansexual, who enjoys drawing, listening to music, and playing on older consoles like the Wii and PS3! (18+ Strangers DNI!!) I plan on going into coding and graphic design in the future!
 ## Fandoms!:
-I'm currently in fandoms such as Vocaloid, OSC, Jack Stauber, Animal Crossing! Previous fandoms include Pokémon (my interest comes back every couple years), Edmundverse, and Regretevator.
+I'm currently in fandoms such as Vocaloid (also PJSK), OSC, Jack Stauber, Animal Crossing! Previous fandoms include Pokémon (my interest comes back every couple years), Edmundverse, and Regretevator.
 ## Songs I like?:
-At the moment, I really like Ultimate Senpai by PinocchioP, Cheeseburger Family and Dinner Is Not Over by Jack Stauber, and Cabinet Man by Lemon Demon!
+At the moment, I really like Ultimate Senpai by PinocchioP, Fighter and Dinner Is Not Over by Jack Stauber, and Suburbia Overture by Will Wood!
 ## Favourite Characters?:
-Some of my favourite characters at this point in time are Remote (BFDI), Pencil (BFDI), Gumi (Vocaloid/SynthV), Kevin (SynthV), Pecan (Animal Crossing), and Adachi Rei (UTAU/Vocaloid)
+Some of my favourite characters at this point in time are Remote (BFDI), Pencil (BFDI), Gumi (Vocaloid/SynthV), Kevin (SynthV), Pecan (Animal Crossing), Kanade Yoisaki (Project Sekai) and Adachi Rei (UTAU/Vocaloid)
 ## What platforms am I on?:
-Discord (basicdaydreams), Pony Town (Usually with an Ultimate Senpai skin), TikTok (cyangirl_), Tumblr (themarigoldsthebuttercups), and Pinterest (themarigoldsthebuttercups).
+Discord (basicdaydreams), Pony Town (Usually with an Ultimate Senpai skin), TikTok (cyangirl_ and themarigoldsthebuttercups), Tumblr (themarigoldsthebuttercups), and Pinterest (themarigoldsthebuttercups).
 
 <img width="398" height="63" alt="17951212730913228999181603357283" src="https://github.com/user-attachments/assets/43dfdb8f-903f-4d64-ad8e-d9669242a27c" />
 
